@@ -1,5 +1,11 @@
 # dead-space-2-vr
 
+> ### ⏸️ Paused (2026-09-23)
+>
+> **There is already a VR mod for Dead Space 2: [DeadSpace2VR](https://github.com/chortdev/DeadSpace2VR)** by chortdev. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Dead Space 2** (2011), a flat-to-VR modding project. Started 2026-09-13.
 
 | Folder | What lives here |
