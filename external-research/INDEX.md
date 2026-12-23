@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: A public, free Dead Space 2 VR mod exists: chortdev's DeadSpace2VR, <https://github; pointer in engine-research/inbox/.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: DeadSpace2VR unchanged since 2026-11-23. Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: A public, free Dead Space 2 VR mod exists: chortdev's DeadSpace2VR, <https://github; pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check: Talemann's free mod is still Dead Space 1 only; nothing public about Dead Space 2 (chortdev's Patreon not re-checked). Nothing new._
 
